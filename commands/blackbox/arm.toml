@@ -1,0 +1,6 @@
+description = "Snapshot the current repository baseline with blackbox arm"
+prompt = """
+Run `blackbox arm` in the current repository to snapshot the working tree baseline before making edits.
+If `.blackbox.yml` does not exist yet, tell the user and offer to run `blackbox init` first.
+Report the armed file count and tree hash concisely.
+"""

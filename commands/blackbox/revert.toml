@@ -1,0 +1,5 @@
+description = "Revert a single file to its armed blackbox baseline"
+prompt = """
+Run `blackbox revert` on the path specified in {{args}} to restore it to its armed baseline (or delete it if it was created after `blackbox arm`).
+If no path was provided in {{args}}, ask the user which file path they want to revert.
+"""

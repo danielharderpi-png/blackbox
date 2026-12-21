@@ -1,0 +1,6 @@
+{
+  "name": "blackbox",
+  "version": "1.0.0",
+  "description": "Deterministic flight recorder for AI coding sessions: arm pre-session snapshots, audit claim-vs-reality diffs, enforce no-fly zones and secret rules, and revert individual files.",
+  "contextFileName": "GEMINI.md"
+}

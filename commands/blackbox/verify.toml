@@ -1,0 +1,6 @@
+description = "Audit session changes against the armed blackbox baseline"
+prompt = """
+Run `blackbox verify` against the armed baseline in the current repository.
+If the user provided a summary in {{args}}, pass it with `--summary`; otherwise write a concise summary of the files and backticked identifiers changed in this session and pass it via `--summary`.
+Report any `[NO-FLY]`, `[SENSITIVE]`, `[POLICY TAMPER]`, phantom claims, or unreported mutations clearly.
+"""

@@ -124,6 +124,16 @@ during the session, `verify` raises `[POLICY TAMPER]` and fails.
 
 ![blackbox Antigravity plugin](assets/bbox-AGplugin.png)
 
+## Gemini CLI Extension
+
+Install `blackbox` directly as a [Gemini CLI](https://geminicli.com/extensions/browse/) extension (requires the `blackbox` CLI on `PATH`):
+
+```sh
+gemini extensions install https://github.com/danielharderpi-png/blackbox
+```
+
+This adds `GEMINI.md` self-verification rules, the `blackbox` agent skill, and custom slash commands (`/blackbox:arm`, `/blackbox:verify`, and `/blackbox:revert`).
+
 ## Safety notes
 
 - `blackbox` audits; it does not sandbox. See [SECURITY.md](SECURITY.md).
